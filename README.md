@@ -19,11 +19,10 @@ your sites as you like through a single local API.
 ## Install
 
 ```bash
-cd packages/connect
+git clone https://github.com/Bruncsoft/bruncsoft-connect.git
+cd bruncsoft-connect
 npm install
 ```
-
-(Or, once published, `npm install -g @bruncsoft/connect`.)
 
 ## Quick start
 

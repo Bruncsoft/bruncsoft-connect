@@ -131,3 +131,6 @@ since a self-hosted hub usually *wants* to reach your internal sites).
 ```bash
 npm test
 ```
+
+Copyright (c) 2026 **Bruncsoft**.\
+Created by **Viktor Brunclík**.
